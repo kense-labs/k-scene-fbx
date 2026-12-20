@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K FBX 场景文件头与坐标轴适配器，校验版本范围(7100..7700)、上轴索引(0..2)与单位缩放因子。",
+  "domain": "版本号、上轴索引(0..3)与单位缩放因子共 24 组 FBX 适配验证。",
+  "mutant": [
+    "    if req.version < 7100 || req.version > 7700 {",
+    "    if req.version < 6000 || req.version > 7700 {"
+  ]
+}

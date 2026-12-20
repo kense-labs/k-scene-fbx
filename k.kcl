@@ -1,6 +1,6 @@
 package {
     name = "scene_fbx"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1483 K 场景文件适配 (图形与媒体 / 三维内容)"

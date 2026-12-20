@@ -1,6 +1,6 @@
 # k-scene-fbx
 
-K1483 · 场景文件适配 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1483 · 场景文件适配 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K FBX 场景文件头与坐标轴适配器，校验版本范围(7100..7700)、上轴索引(0..2)与单位缩放因子。
 
@@ -11,7 +11,7 @@ K1483 · 场景文件适配 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import scene_fbx;`：
 
 ```sh
-k add kense-labs/k-scene-fbx --version "^0.1.0"
+k add kense-labs/k-scene-fbx --version "^0.1.1"
 k lock
 k audit
 ```

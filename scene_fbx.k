@@ -1,7 +1,7 @@
 namespace scene_fbx;
 
 import std;
-import .internal.core;
+import .internal.scene_fbx_core;
 
 struct FbxHeader {
     magic_ok:         bool = true,
@@ -40,6 +40,6 @@ fn import_scene(req: FbxHeader&) -> FbxScene {
         ok:         true,
         rc:         0,
         node_count: req.node_count,
-        meter_mm:   core::to_meters_mm(100, req.unit_scale_milli),
+        meter_mm:   scene_fbx_core::to_meters_mm(100, req.unit_scale_milli),
     };
 }

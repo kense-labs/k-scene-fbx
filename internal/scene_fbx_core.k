@@ -1,4 +1,4 @@
-namespace core;
+namespace scene_fbx_core;
 
 import std;
 

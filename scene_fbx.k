@@ -18,7 +18,7 @@ struct FbxScene {
     meter_mm:   i64  = 0,
 }
 
-fn fbx_diagnostic(rc: i64) -> const u8[:] {
+inline fn fbx_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_fbx_magic"; }
     if rc == 2 { return "unsupported_fbx_version"; }
@@ -26,7 +26,7 @@ fn fbx_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn import_scene(req: FbxHeader&) -> FbxScene {
+inline fn import_scene(req: FbxHeader&) -> FbxScene {
     if !req.magic_ok {
         return FbxScene { ok: false, rc: 1, .. };
     }
